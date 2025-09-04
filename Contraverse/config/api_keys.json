@@ -1,0 +1,7 @@
+{
+    "binance": "YOUR_BINANCE_KEY",
+    "covalent": "YOUR_COVALENT_KEY",
+    "moralis": "YOUR_MORALIS_KEY",
+    "etherscan": "YOUR_ETHERSCAN_KEY",
+    "lunacrush": "YOUR_LUNARCRUSH_KEY"
+}

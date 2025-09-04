@@ -1,0 +1,10 @@
+{
+  "timeframes": ["4h", "1d", "1w"],
+  "lookback": 20,
+  "volume_thresholds": {
+    "4h": 1.5,
+    "1d": 2.0,
+    "1w": 2.5
+  },
+  "scheduler_interval_hours": 4
+}
